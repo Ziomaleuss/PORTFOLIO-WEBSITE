@@ -1,0 +1,106 @@
+/* --------------    Fonty    -----------------*/
+
+/* --------------    glowna strona -----------------*/
+body {
+  background-color: rgb(29, 29, 29);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.sekcja
+ {
+    flex-direction: column;
+  box-shadow: 0px 0px 50px black;
+  margin: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  background-color: rgb(37, 37, 37);
+  width: 20%;
+  height: 70%;
+  border-radius: 25px;
+  transition: 400ms;
+}
+.sekcja:hover
+{
+    transform: scale(1.05);
+}
+.sekcja button {
+  box-shadow: 0px 0px 10px white;
+  color: white;
+  background-color: rgb(37, 37, 37);
+  border: 1px solid white;
+  width: 200px;
+  height: 40px;
+  border-radius: 20px;
+  font-size: 20px;
+  transition: 400ms;
+}
+
+.sekcja button:hover {
+  background-color: white;
+  color: black;
+  border: none;
+}
+
+.sekcja button:active {
+  border: none;
+  background-color: rgb(161, 161, 161);
+}
+.nag {
+  font-weight: bold;
+  text-align: left;
+  font-size: 40px;
+  text-shadow: 0px 0px 3px white;
+}
+.text {
+  text-align: left;
+  color: rgb(207, 207, 207);
+}
+.imageclearom
+{
+    border-radius: 25px;
+    height: 60%;
+    width: 100%;
+    float: right;
+    background:
+    linear-gradient(rgba(37, 37, 37, 0.158), rgb(37, 37, 37)),
+    url("../../sorces/images/placeholder.png") center / cover no-repeat;
+}
+.imageclearkn
+{
+    border-radius: 25px;
+    height: 60%;
+    width: 100%;
+    float: right;
+    background:
+    linear-gradient(rgba(37, 37, 37, 0.158), rgb(37, 37, 37)),
+    url("../../sorces/images/kontact.png") center / cover no-repeat;
+}
+.imageclearpr
+{
+    border-radius: 25px;
+    height: 60%;
+    width: 100%;
+    float: right;
+    background:
+    linear-gradient(rgba(37, 37, 37, 0.158), rgb(37, 37, 37)),
+    url("../../sorces/images/projekty.png") center / cover no-repeat;
+}
+.info
+{
+    padding: 20px;
+    height: 40%;
+    width: 100%;
+    float: left;
+    
+}
